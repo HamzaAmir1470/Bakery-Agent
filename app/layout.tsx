@@ -1,4 +1,3 @@
-// @ts-expect-error CSS imports are handled by Next.js.
 import "./globals.css";
 export const metadata = { title: "Proofer" };
 export default function Layout({ children }: { children: React.ReactNode }) {
